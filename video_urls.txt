@@ -1,0 +1,36 @@
+# Video URLs to download from any supported platform
+# Lines starting with # are comments and will be ignored
+
+# Test URL that we know works (Instagram)
+https://www.instagram.com/reel/DL7RbOnIkMy/
+
+# Example URLs from various platforms (uncomment to use)
+# YouTube videos
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+
+# Instagram videos
+# https://www.instagram.com/reel/ABC123/
+# https://www.instagram.com/p/DEF456/
+
+# TikTok videos
+# https://www.tiktok.com/@user/video/123456789
+
+# Twitter/X videos
+# https://twitter.com/user/status/123456789
+
+# Vimeo videos
+# https://vimeo.com/123456789
+
+# Facebook videos
+# https://www.facebook.com/watch/?v=123456789
+
+# You can add more URLs below (one per line)
+# Supports thousands of platforms - see: yt-dlp --list-extractors
+# Empty lines are ignored
+
+
+https://www.instagram.com/reel/DL7RbOnIkMy/?utm_source=ig_web_copy_link
+https://www.youtube.com/shorts/mKh1t4Hb1ps
+https://www.youtube.com/watch?v=5x9P6mfxT1k
+https://www.facebook.com/reel/2534454290248839
+https://www.facebook.com/watch?v=1122188206419623
